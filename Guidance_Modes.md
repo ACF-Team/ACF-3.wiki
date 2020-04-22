@@ -105,9 +105,8 @@ In comparison to ACF-2, this new iteration of ACF features a reworked set of gui
   * An optical computer must be linked to the rack.
   * Said optical computer must also be Active while guiding the missile.
 * Limitations:
-  * The missile must retain line of sight with its rack in order to be guided. Once it regains line of sight it can be guided again.
+  * The target position for the missile will be updated every 5 seconds.
   * The guiding signal can be jammed (NOT IMPLEMENTED YET).
-  * The target position for the missile will be updated every 1 second (NOT IMPLEMENTED YET).
 * Available for:
   * GBU-10
   * GBU-12
