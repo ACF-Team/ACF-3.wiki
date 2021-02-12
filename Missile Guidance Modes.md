@@ -1,6 +1,6 @@
 In comparison to ACF-2, this new iteration of ACF features a reworked set of guidance modes for bombs and missiles to use.
 
-# Dumb
+## Dumb
 Description:
 ```md
 Default guidance mode, provides no guidance at all.
@@ -26,7 +26,9 @@ Usage:
 1. Just fire.
 ```
 
-# Radio (MCLOS)
+---
+
+## Radio (MCLOS)
 Description:
 ```md
 Manually controlled radio ordnance, requires user input.
@@ -57,7 +59,7 @@ Usage:
 2. Use the Elevation and Azimuth inputs on the joystick to steer the munition. Values are on degrees.
 ```
 
-# Radio (SACLOS)
+## Radio (SACLOS)
 Description:
 ```md
 Semi-automatically controlled radio ordnance, requires an aiming entity.
@@ -88,7 +90,9 @@ Usage:
 2. Aim the guidance computer towards the position you want to hit.
 ```
 
-# Wire (MCLOS)
+---
+
+## Wire (MCLOS)
 Description:
 ```md
 Manually controlled wire ordnance, requires user input.
@@ -118,7 +122,9 @@ Usage:
 2. Use the Elevation and Azimuth inputs on the joystick to steer the munition. Values are on degrees.
 ```
 
-# Wire (SACLOS)
+---
+
+## Wire (SACLOS)
 Description:
 ```md
 Semi-automatically controlled wire ordnance, requires an aiming entity.
@@ -150,7 +156,9 @@ Usage:
 2. Aim the guidance computer towards the position you want to hit.
 ```
 
-# Laser
+---
+
+## Laser
 Description:
 ```md
 Semi-automatically controlled laser ordnance, requires a lasing source.
@@ -192,7 +200,9 @@ Usage:
   - Players can also use the Laser Designation SWEP to lase targets (NOT IMPLEMENTED YET).
 ```
 
-# GPS
+---
+
+## GPS
 Description:
 ```md
 World position based guidance.
@@ -200,7 +210,7 @@ World position based guidance.
 
 Requirements:
 ```md
-* A GPS computer must be linked to the firing rack.
+* A GPS transmitter must be linked to the firing rack.
   - The input Coordinates vector must be different than [0, 0, 0].
 ```
 
@@ -225,7 +235,9 @@ Usage:
 2. Update the Coordinates input to the position you want to hit.
 ```
 
-# Anti-Radiation
+---
+
+## Anti-Radiation
 Description:
 ```md
 Fire-and-forget Suppression of Enemy Air Defenses (SEAD) ordnance.
@@ -254,7 +266,9 @@ Usage:
 2. The munition will target the most centered active radar it can find inside its tracking cone.
 ```
 
-# Infrared Homing
+---
+
+## Infrared Homing
 Description:
 ```md
 Fire-and-forget heat-seeking ordnance
@@ -285,7 +299,9 @@ Usage:
 2. The munition will target the most centered contraption it can find inside its tracking cone.
 ```
 
-# Anti-Missile
+---
+
+## Anti-Missile
 Description:
 ```md
 Point defense ordnance.
@@ -315,7 +331,9 @@ Usage:
 2. The munition will be guided towards the most centered target the radar has detected.
 ```
 
-# Semi-Active Radar Homing
+---
+
+## Semi-Active Radar Homing
 Description:
 ```md
 Radar reflection based guidance.
@@ -349,7 +367,9 @@ Usage:
   - The munition will remain unguided if it can't see any of the targets provided by the radar.
 ```
 
-# Active Radar Homing
+---
+
+## Active Radar Homing
 Description:
 ```md
 Radar reflection based guidance with fire-and-forget capabilities.
