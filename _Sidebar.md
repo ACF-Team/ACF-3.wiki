@@ -13,7 +13,8 @@
 * [[Engines]]
 * [[Gearboxes]]
 * [[Guidance Devices]]
-* [[Missile Guidance Modes]]
+* [[Guidance Modes]]
+* [[Hooks]] (WIP!)
 * [[Radars]]
 * [[Weaponry]]
 
