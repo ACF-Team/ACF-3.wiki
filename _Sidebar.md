@@ -17,6 +17,7 @@
 * [[Hooks]] (WIP!)
 * [[Radars]]
 * [[Weaponry]]
+* [[Turrets]]
 
 ---
 
@@ -24,6 +25,7 @@
 
 * [[Tank Mobility Guide]]
 * [[Car Mobility Guide]] (WIP!)
+* [[Turret Assembly Guide]]
 
 ---
 

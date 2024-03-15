@@ -55,7 +55,11 @@ Overall your controls should have turned out to be like this:
 * **R** to shift up
 * **F** to shift down
 
-**Important note regarding gearboxes: With ACF in its current state as of writing, total brake power scales with each engine connected and active. Brakes are also sorta weak, especially when it comes to tracks, and as such they can go 1-100 and give more power, but you will probably only ever need maybe 20. A good rule of thumb for brake power however is 20 divided by the number of engines, so if you have 2 engines, use a brake power of 10.**
+**Important note regarding brakes: brake power has received several changes since this was last written, and as of writing it now has no limits as it scales differently. Generally for cars up to 100 may be the most someone will ever need, but for tank tracks with the extra rotating mass of the other wheels you'll need higher, it is not uncommon to see 300 or higher.**
+
+In the future, you may want more precision with placing the wheels and constraining them, which is where tools such as Precision Alignment or the Precision Tool come in.
+
+Next: [[Turret Assembly Guide]]
 
 [engines]: ../wiki/Engines
 [gearboxes]: ../wiki/Gearboxes
