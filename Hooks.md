@@ -12,10 +12,6 @@
 
 ### ACF_CanUpdateEntity
 
-### ACF_OnServerDataUpdate
-
-### ACF_OnClientDataUpdate
-
 ### ACF_UpdateRoundData
 
 ### ACF_GetDisplayData
@@ -64,6 +60,8 @@
 
 ### ACF_OnUpdateServerData
 
+### ACF_OnUploadServerData
+
 ### OnMissileLaunched
 
 ---
@@ -95,3 +93,5 @@
 ### ACF_BulletEffect
 
 ### ACF_OnUpdateClientData
+
+### ACF_OnUploadClientData
