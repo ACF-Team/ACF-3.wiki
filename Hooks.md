@@ -62,6 +62,8 @@
 
 ### ACF_SOUND_MISSILE
 
+### ACF_OnUpdateServerData
+
 ### OnMissileLaunched
 
 ---
@@ -91,3 +93,5 @@
 ### ACF_DrawBoxes
 
 ### ACF_BulletEffect
+
+### ACF_OnUpdateClientData
