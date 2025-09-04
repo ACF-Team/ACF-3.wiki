@@ -1,7 +1,7 @@
 ![ACF Sidebar Logo](images/acf-logo-sidebar.png)
 
-**[[Home]]**
-**[[Frequently Asked Questions]]**
+* **[[Home]]**
+* **[[Frequently Asked Questions]]**
 
 ---
 
